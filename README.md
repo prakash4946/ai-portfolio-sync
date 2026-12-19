@@ -1,9 +1,16 @@
-# AI Portfolio Sync — GitHub · Hugging Face · Portfolio
+# AI Portfolio Sync — GitHub · Hugging Face · Blogs · Portfolio
+
+**Prakash, AI Engineer — Agent Engineering & Sandbox Optimization**
 
 One central repo that keeps everything in sync:
 
 - **GitHub** — [github.com/prakash4946](https://github.com/prakash4946) — code for 36 ML-to-advanced-AI projects
 - **Hugging Face** — [huggingface.co/prakash4946](https://huggingface.co/prakash4946) — models, datasets, and (next) live Spaces demos
+- **Blogs (synced, same posts everywhere):**
+  - Hashnode — [prakash4946.hashnode.dev](https://prakash4946.hashnode.dev)
+  - DEV — [dev.to/prakash4946](https://dev.to/prakash4946)
+  - Medium — [medium.com/@prakash4946](https://medium.com/@prakash4946)
+  - Substack — [prakash4946.substack.com](https://prakash4946.substack.com)
 - **Portfolio** — link to be added when provided; it will read from the same registry
 
 ## How the sync works
