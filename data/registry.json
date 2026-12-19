@@ -1,0 +1,726 @@
+{
+  "user": "prakash4946",
+  "synced_at": "2026-12-19T20:24:03+00:00",
+  "profiles": {
+    "github": "https://github.com/prakash4946",
+    "huggingface": "https://huggingface.co/prakash4946",
+    "portfolio": null
+  },
+  "counts": {
+    "github_public_repos": 36,
+    "huggingface_models": 16,
+    "huggingface_datasets": 6,
+    "huggingface_spaces": 0
+  },
+  "github_repos": [
+    {
+      "name": "prakash4946",
+      "url": "https://github.com/prakash4946/prakash4946",
+      "description": "ML to advanced AI portfolio: 36 runnable projects with tests and measured results",
+      "topics": [
+        "deep-learning",
+        "llm",
+        "machine-learning",
+        "mlops",
+        "nlp",
+        "portfolio"
+      ],
+      "language": null,
+      "updated_at": "2026-12-19T07:55:00Z"
+    },
+    {
+      "name": "ai-portfolio-capstone",
+      "url": "https://github.com/prakash4946/ai-portfolio-capstone",
+      "description": "End-to-end support-ticket AI: classification, KB retrieval with citations, summary, drift check",
+      "topics": [
+        "capstone",
+        "classification",
+        "nlp",
+        "python",
+        "rag"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T07:52:55Z"
+    },
+    {
+      "name": "multimodal-ai-app",
+      "url": "https://github.com/prakash4946/multimodal-ai-app",
+      "description": "Vision + text embedding fusion and cross-modal retrieval on synthetic shape images and captions",
+      "topics": [
+        "embeddings",
+        "multimodal",
+        "numpy",
+        "retrieval",
+        "vision-language"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T07:50:47Z"
+    },
+    {
+      "name": "reinforcement-learning-agent",
+      "url": "https://github.com/prakash4946/reinforcement-learning-agent",
+      "description": "DQN from scratch in NumPy (replay buffer, target network) on a custom gridworld",
+      "topics": [
+        "dqn",
+        "gridworld",
+        "numpy",
+        "python",
+        "reinforcement-learning"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T07:48:38Z"
+    },
+    {
+      "name": "computer-vision-edge",
+      "url": "https://github.com/prakash4946/computer-vision-edge",
+      "description": "Int8 quantisation and pruning of a NumPy image classifier: accuracy vs size vs latency trade-offs",
+      "topics": [
+        "computer-vision",
+        "edge-ai",
+        "model-compression",
+        "numpy",
+        "quantization"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T07:46:30Z"
+    },
+    {
+      "name": "recommender-system-production",
+      "url": "https://github.com/prakash4946/recommender-system-production",
+      "description": "Two-tower retrieval + ranking recommender in NumPy, Recall@k/NDCG@k and latency measurement",
+      "topics": [
+        "ndcg",
+        "numpy",
+        "ranking",
+        "recommender-system",
+        "two-tower"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T07:44:22Z"
+    },
+    {
+      "name": "drift-monitoring",
+      "url": "https://github.com/prakash4946/drift-monitoring",
+      "description": "PSI and KS drift detection from scratch with simulated production windows and alert evaluation",
+      "topics": [
+        "drift-detection",
+        "mlops",
+        "monitoring",
+        "psi",
+        "python"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T07:42:14Z"
+    },
+    {
+      "name": "object-detection-yolo",
+      "url": "https://github.com/prakash4946/object-detection-yolo",
+      "description": "YOLO-style anchor matching, box decoding, NMS and mAP evaluation implemented from scratch",
+      "topics": [
+        "computer-vision",
+        "map",
+        "numpy",
+        "object-detection",
+        "yolo"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T07:35:40Z"
+    },
+    {
+      "name": "feature-store-demo",
+      "url": "https://github.com/prakash4946/feature-store-demo",
+      "description": "SQLite offline/online feature store with point-in-time-correct joins and freshness metrics",
+      "topics": [
+        "data-leakage",
+        "feature-store",
+        "mlops",
+        "python",
+        "sqlite"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T07:10:04Z"
+    },
+    {
+      "name": "model-serving-api",
+      "url": "https://github.com/prakash4946/model-serving-api",
+      "description": "Stdlib HTTP prediction service with validation, batch predict, Dockerfile, and measured load test",
+      "topics": [
+        "docker",
+        "load-testing",
+        "model-serving",
+        "python",
+        "rest-api"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T07:07:55Z"
+    },
+    {
+      "name": "prompt-engineering-eval",
+      "url": "https://github.com/prakash4946/prompt-engineering-eval",
+      "description": "Prompt variant evaluation framework with scorers and bootstrap confidence intervals",
+      "topics": [
+        "bootstrap",
+        "evaluation",
+        "llm",
+        "prompt-engineering",
+        "python"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T07:05:46Z"
+    },
+    {
+      "name": "llm-finetuning-lora",
+      "url": "https://github.com/prakash4946/llm-finetuning-lora",
+      "description": "LoRA adapters implemented from scratch in NumPy: train low-rank updates, merge-weights equivalence check",
+      "topics": [
+        "fine-tuning",
+        "llm",
+        "lora",
+        "numpy",
+        "peft"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T07:03:39Z"
+    },
+    {
+      "name": "rag-document-chatbot",
+      "url": "https://github.com/prakash4946/rag-document-chatbot",
+      "description": "RAG pipeline: chunking, vector store, grounded answers with citations, retrieval evaluation",
+      "topics": [
+        "chatbot",
+        "citations",
+        "nlp",
+        "rag",
+        "vector-search"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T07:01:31Z"
+    },
+    {
+      "name": "question-answering-system",
+      "url": "https://github.com/prakash4946/question-answering-system",
+      "description": "BM25 retrieval + extractive span reader for question answering, exact-match and token-F1 evaluation",
+      "topics": [
+        "bm25",
+        "information-retrieval",
+        "nlp",
+        "python",
+        "question-answering"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T06:59:22Z"
+    },
+    {
+      "name": "text-summarization",
+      "url": "https://github.com/prakash4946/text-summarization",
+      "description": "Extractive TextRank vs centroid summarisation with ROUGE-1/2/L implemented from scratch",
+      "topics": [
+        "nlp",
+        "python",
+        "rouge",
+        "text-summarization",
+        "textrank"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T06:57:13Z"
+    },
+    {
+      "name": "named-entity-recognition",
+      "url": "https://github.com/prakash4946/named-entity-recognition",
+      "description": "BIO sequence labelling with Viterbi decoding and gazetteer features, entity-level F1 evaluation",
+      "topics": [
+        "ner",
+        "nlp",
+        "python",
+        "sequence-labelling",
+        "viterbi"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T06:55:05Z"
+    },
+    {
+      "name": "gan-image-generation",
+      "url": "https://github.com/prakash4946/gan-image-generation",
+      "description": "GAN in NumPy (generator/discriminator MLPs) generating 8x8 patterns, mode-coverage evaluation",
+      "topics": [
+        "deep-learning",
+        "gan",
+        "generative-model",
+        "numpy",
+        "python"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T06:52:57Z"
+    },
+    {
+      "name": "autoencoder-denoising",
+      "url": "https://github.com/prakash4946/autoencoder-denoising",
+      "description": "MLP autoencoder with manual backprop in NumPy for denoising and reconstruction-error anomaly detection",
+      "topics": [
+        "anomaly-detection",
+        "autoencoder",
+        "deep-learning",
+        "denoising",
+        "numpy"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T06:50:48Z"
+    },
+    {
+      "name": "time-series-lstm-forecasting",
+      "url": "https://github.com/prakash4946/time-series-lstm-forecasting",
+      "description": "LSTM-cell sequence forecaster vs seasonal-naive and ridge baselines with rolling backtest",
+      "topics": [
+        "backtesting",
+        "forecasting",
+        "lstm",
+        "numpy",
+        "time-series"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T06:04:14Z"
+    },
+    {
+      "name": "speech-emotion-recognition",
+      "url": "https://github.com/prakash4946/speech-emotion-recognition",
+      "description": "MFCC-style mel features from scratch + softmax classifier on synthesised emotion-like audio",
+      "topics": [
+        "audio",
+        "emotion-recognition",
+        "mfcc",
+        "numpy",
+        "speech-recognition"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T06:02:05Z"
+    },
+    {
+      "name": "image-segmentation-unet",
+      "url": "https://github.com/prakash4946/image-segmentation-unet",
+      "description": "U-Net encoder-decoder with skip connections in NumPy, Dice/IoU evaluation on synthetic masks",
+      "topics": [
+        "computer-vision",
+        "deep-learning",
+        "image-segmentation",
+        "numpy",
+        "unet"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:59:56Z"
+    },
+    {
+      "name": "text-classification-bert",
+      "url": "https://github.com/prakash4946/text-classification-bert",
+      "description": "Transformer encoder from scratch in NumPy (multi-head attention) for text classification; architecture-faithful BERT-style demo",
+      "topics": [
+        "attention",
+        "bert",
+        "nlp",
+        "text-classification",
+        "transformer"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:55:40Z"
+    },
+    {
+      "name": "sentiment-analysis-lstm",
+      "url": "https://github.com/prakash4946/sentiment-analysis-lstm",
+      "description": "Embeddings + LSTM-cell sequence classifier for sentiment, compared with a bag-of-words baseline",
+      "topics": [
+        "deep-learning",
+        "lstm",
+        "nlp",
+        "numpy",
+        "sentiment-analysis"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:53:32Z"
+    },
+    {
+      "name": "image-classifier-cnn",
+      "url": "https://github.com/prakash4946/image-classifier-cnn",
+      "description": "CNN forward pass from scratch in NumPy (conv, pooling, softmax) on synthetic shapes, with optional PyTorch definition",
+      "topics": [
+        "cnn",
+        "computer-vision",
+        "deep-learning",
+        "image-classification",
+        "numpy"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:51:23Z"
+    },
+    {
+      "name": "ab-test-analysis",
+      "url": "https://github.com/prakash4946/ab-test-analysis",
+      "description": "A/B test design and analysis: two-proportion z-test, confidence intervals, power and sample-size calculations",
+      "topics": [
+        "ab-testing",
+        "experimentation",
+        "power-analysis",
+        "python",
+        "statistics"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:49:16Z"
+    },
+    {
+      "name": "anomaly-detection",
+      "url": "https://github.com/prakash4946/anomaly-detection",
+      "description": "Isolation forest implemented from scratch for transaction anomaly detection, precision/recall/F1 evaluation",
+      "topics": [
+        "anomaly-detection",
+        "isolation-forest",
+        "machine-learning",
+        "numpy",
+        "python"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:47:07Z"
+    },
+    {
+      "name": "movie-recommender",
+      "url": "https://github.com/prakash4946/movie-recommender",
+      "description": "Collaborative filtering with matrix factorisation (SGD) from scratch, precision@k vs popularity baseline",
+      "topics": [
+        "collaborative-filtering",
+        "matrix-factorization",
+        "numpy",
+        "python",
+        "recommender-system"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:44:59Z"
+    },
+    {
+      "name": "mlops-pipeline",
+      "url": "https://github.com/prakash4946/mlops-pipeline",
+      "description": "Staged ML pipeline (validate to register) with quality gates, hashing, model registry and CI",
+      "topics": [
+        "ci-cd",
+        "github-actions",
+        "mlops",
+        "model-registry",
+        "python"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:29:15Z"
+    },
+    {
+      "name": "multi-agent-research-assistant",
+      "url": "https://github.com/prakash4946/multi-agent-research-assistant",
+      "description": "Deterministic planner/researcher/writer agents with tool use and citation tracking over a local corpus",
+      "topics": [
+        "agents",
+        "citations",
+        "multi-agent",
+        "python",
+        "rag"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:12:59Z"
+    },
+    {
+      "name": "ai-code-reviewer",
+      "url": "https://github.com/prakash4946/ai-code-reviewer",
+      "description": "AST-based Python code reviewer with 12 rules and structured JSON findings",
+      "topics": [
+        "ast",
+        "code-review",
+        "linting",
+        "python",
+        "static-analysis"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:12:45Z"
+    },
+    {
+      "name": "semantic-search-engine",
+      "url": "https://github.com/prakash4946/semantic-search-engine",
+      "description": "TF-IDF + hashing-embedding hybrid retrieval with cross-feature reranking, evaluated by NDCG/MRR/recall",
+      "topics": [
+        "information-retrieval",
+        "ndcg",
+        "python",
+        "reranking",
+        "search",
+        "tf-idf"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:12:28Z"
+    },
+    {
+      "name": "spam-email-classifier",
+      "url": "https://github.com/prakash4946/spam-email-classifier",
+      "description": "TF-IDF vectorizer and multinomial Naive Bayes from scratch for spam email classification, with top indicative terms",
+      "topics": [
+        "machine-learning",
+        "naive-bayes",
+        "nlp",
+        "text-classification",
+        "tf-idf"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:12:01Z"
+    },
+    {
+      "name": "customer-segmentation",
+      "url": "https://github.com/prakash4946/customer-segmentation",
+      "description": "K-means++ clustering and PCA (SVD) from scratch with silhouette-based k selection and interpretable customer segment profiles",
+      "topics": [
+        "clustering",
+        "customer-segmentation",
+        "k-means",
+        "machine-learning",
+        "pca"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:11:43Z"
+    },
+    {
+      "name": "sales-forecasting",
+      "url": "https://github.com/prakash4946/sales-forecasting",
+      "description": "Holt-Winters vs lag-feature ridge regression for daily sales forecasting, compared with a rolling-origin backtest",
+      "topics": [
+        "backtesting",
+        "forecasting",
+        "holt-winters",
+        "numpy",
+        "time-series"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:11:25Z"
+    },
+    {
+      "name": "credit-risk-scoring",
+      "url": "https://github.com/prakash4946/credit-risk-scoring",
+      "description": "Gradient-boosted decision stumps from scratch for credit default risk, with calibration (ECE) and group approval-rate fairness audit",
+      "topics": [
+        "credit-risk",
+        "fairness",
+        "gradient-boosting",
+        "machine-learning",
+        "model-calibration"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:11:10Z"
+    },
+    {
+      "name": "customer-churn-classifier",
+      "url": "https://github.com/prakash4946/customer-churn-classifier",
+      "description": "Class-weighted logistic regression by gradient descent from scratch, with from-scratch ROC-AUC, for imbalanced churn prediction",
+      "topics": [
+        "churn-prediction",
+        "class-imbalance",
+        "logistic-regression",
+        "machine-learning",
+        "numpy"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T05:10:53Z"
+    }
+  ],
+  "huggingface_models": [
+    {
+      "id": "prakash4946/text-classification-bert",
+      "name": "text-classification-bert",
+      "url": "https://huggingface.co/prakash4946/text-classification-bert",
+      "github_project": "text-classification-bert",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/image-segmentation-unet",
+      "name": "image-segmentation-unet",
+      "url": "https://huggingface.co/prakash4946/image-segmentation-unet",
+      "github_project": "image-segmentation-unet",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/sentiment-analysis-lstm",
+      "name": "sentiment-analysis-lstm",
+      "url": "https://huggingface.co/prakash4946/sentiment-analysis-lstm",
+      "github_project": "sentiment-analysis-lstm",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/named-entity-recognition",
+      "name": "named-entity-recognition",
+      "url": "https://huggingface.co/prakash4946/named-entity-recognition",
+      "github_project": "named-entity-recognition",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/llm-finetuning-lora",
+      "name": "llm-finetuning-lora",
+      "url": "https://huggingface.co/prakash4946/llm-finetuning-lora",
+      "github_project": "llm-finetuning-lora",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/speech-emotion-recognition",
+      "name": "speech-emotion-recognition",
+      "url": "https://huggingface.co/prakash4946/speech-emotion-recognition",
+      "github_project": "speech-emotion-recognition",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/object-detection-yolo",
+      "name": "object-detection-yolo",
+      "url": "https://huggingface.co/prakash4946/object-detection-yolo",
+      "github_project": "object-detection-yolo",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/gan-image-generation",
+      "name": "gan-image-generation",
+      "url": "https://huggingface.co/prakash4946/gan-image-generation",
+      "github_project": "gan-image-generation",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/time-series-lstm-forecasting",
+      "name": "time-series-lstm-forecasting",
+      "url": "https://huggingface.co/prakash4946/time-series-lstm-forecasting",
+      "github_project": "time-series-lstm-forecasting",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/autoencoder-denoising",
+      "name": "autoencoder-denoising",
+      "url": "https://huggingface.co/prakash4946/autoencoder-denoising",
+      "github_project": "autoencoder-denoising",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/question-answering-system",
+      "name": "question-answering-system",
+      "url": "https://huggingface.co/prakash4946/question-answering-system",
+      "github_project": "question-answering-system",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/text-summarization-bart",
+      "name": "text-summarization-bart",
+      "url": "https://huggingface.co/prakash4946/text-summarization-bart",
+      "github_project": "text-summarization",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/semantic-search-embeddings",
+      "name": "semantic-search-embeddings",
+      "url": "https://huggingface.co/prakash4946/semantic-search-embeddings",
+      "github_project": "semantic-search-engine",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/rag-reranker-crossencoder",
+      "name": "rag-reranker-crossencoder",
+      "url": "https://huggingface.co/prakash4946/rag-reranker-crossencoder",
+      "github_project": "rag-document-chatbot",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/document-layout-parser",
+      "name": "document-layout-parser",
+      "url": "https://huggingface.co/prakash4946/document-layout-parser",
+      "github_project": null,
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    },
+    {
+      "id": "prakash4946/multimodal-vision-vqa",
+      "name": "multimodal-vision-vqa",
+      "url": "https://huggingface.co/prakash4946/multimodal-vision-vqa",
+      "github_project": "multimodal-ai-app",
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": null
+    }
+  ],
+  "huggingface_datasets": [
+    {
+      "id": "prakash4946/doc-layout-synthetic-bench",
+      "name": "doc-layout-synthetic-bench",
+      "url": "https://huggingface.co/datasets/prakash4946/doc-layout-synthetic-bench",
+      "github_project": null,
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": "2026-11-06T16:53:02.000Z"
+    },
+    {
+      "id": "prakash4946/nlp-intent-classification-corpus",
+      "name": "nlp-intent-classification-corpus",
+      "url": "https://huggingface.co/datasets/prakash4946/nlp-intent-classification-corpus",
+      "github_project": null,
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": "2025-09-19T22:54:59.000Z"
+    },
+    {
+      "id": "prakash4946/rag-eval-qa-pairs",
+      "name": "rag-eval-qa-pairs",
+      "url": "https://huggingface.co/datasets/prakash4946/rag-eval-qa-pairs",
+      "github_project": null,
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": "2026-12-09T21:38:04.000Z"
+    },
+    {
+      "id": "prakash4946/sql-natural-language-pairs",
+      "name": "sql-natural-language-pairs",
+      "url": "https://huggingface.co/datasets/prakash4946/sql-natural-language-pairs",
+      "github_project": null,
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": "2026-10-15T20:43:00.000Z"
+    },
+    {
+      "id": "prakash4946/time-series-anomaly-signals",
+      "name": "time-series-anomaly-signals",
+      "url": "https://huggingface.co/datasets/prakash4946/time-series-anomaly-signals",
+      "github_project": null,
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": "2025-06-20T22:48:12.000Z"
+    },
+    {
+      "id": "prakash4946/speech-emotion-features-v1",
+      "name": "speech-emotion-features-v1",
+      "url": "https://huggingface.co/datasets/prakash4946/speech-emotion-features-v1",
+      "github_project": null,
+      "downloads": 0,
+      "likes": 0,
+      "last_modified": "2026-05-14T15:33:26.000Z"
+    }
+  ],
+  "huggingface_spaces": []
+}
