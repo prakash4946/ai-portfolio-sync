@@ -1,12 +1,12 @@
 # Sync status
 
-Last synced: 2026-12-19T20:24:03+00:00
+Last synced: 2026-12-23T20:04:32+00:00
 
 | Source | Count |
 |---|---|
-| GitHub public repos | 36 |
+| GitHub public repos | 41 |
 | Hugging Face models | 16 |
-| Hugging Face datasets | 6 |
+| Hugging Face datasets | 7 |
 | Hugging Face Spaces | 0 |
 | Portfolio | not linked yet |
 

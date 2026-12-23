@@ -1,18 +1,78 @@
 {
   "user": "prakash4946",
-  "synced_at": "2026-12-19T20:24:03+00:00",
+  "synced_at": "2026-12-23T20:04:32+00:00",
   "profiles": {
     "github": "https://github.com/prakash4946",
     "huggingface": "https://huggingface.co/prakash4946",
     "portfolio": null
   },
   "counts": {
-    "github_public_repos": 36,
+    "github_public_repos": 41,
     "huggingface_models": 16,
-    "huggingface_datasets": 6,
+    "huggingface_datasets": 7,
     "huggingface_spaces": 0
   },
   "github_repos": [
+    {
+      "name": "ai-system-design-hands-on",
+      "url": "https://github.com/prakash4946/ai-system-design-hands-on",
+      "description": "Hands-on system design for AI applications: detailed use cases, capacity math, trade-offs, failure modes, evals, and runnable Python labs \u2014 RAG, LLM serving, agents & sandboxes",
+      "topics": [
+        "agents",
+        "ai-engineering",
+        "hands-on",
+        "interview-preparation",
+        "llm",
+        "machine-learning",
+        "rag",
+        "system-design"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-23T20:04:08Z"
+    },
+    {
+      "name": "rattle-audit-kit",
+      "url": "https://github.com/prakash4946/rattle-audit-kit",
+      "description": "Audit Anthropic's 12.8M-line Rattle proof-carrying compiler, extract its official Agent Skills, and reproduce its verifier & threat-model demos",
+      "topics": [],
+      "language": "Python",
+      "updated_at": "2026-12-20T23:57:03Z"
+    },
+    {
+      "name": "prakash4946.github.io",
+      "url": "https://github.com/prakash4946/prakash4946.github.io",
+      "description": "Personal site of Prakash (prakash4946)",
+      "topics": [],
+      "language": "HTML",
+      "updated_at": "2026-12-20T23:48:29Z"
+    },
+    {
+      "name": "ai-portfolio-sync",
+      "url": "https://github.com/prakash4946/ai-portfolio-sync",
+      "description": "Central sync hub: GitHub code, Hugging Face models/datasets, 4 blogs, portfolio \u2014 Agent Engineering & Sandbox Optimization",
+      "topics": [],
+      "language": "Python",
+      "updated_at": "2026-12-19T21:09:04Z"
+    },
+    {
+      "name": "universal-software-factory",
+      "url": "https://github.com/prakash4946/universal-software-factory",
+      "description": "\ud83c\udfed Universal Software Factory \u2014 advanced agentic coding harness that turns a spec into verified software: planner/architect/builder/reviewer/verifier, self-repair, guardrails, evals, traces.",
+      "topics": [
+        "agent-harness",
+        "ai-agents",
+        "coding-agent",
+        "evals",
+        "guardrails",
+        "llm",
+        "mlops",
+        "python",
+        "rag",
+        "software-factory"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-19T20:29:33Z"
+    },
     {
       "name": "prakash4946",
       "url": "https://github.com/prakash4946/prakash4946",
@@ -526,7 +586,7 @@
       "name": "text-classification-bert",
       "url": "https://huggingface.co/prakash4946/text-classification-bert",
       "github_project": "text-classification-bert",
-      "downloads": 0,
+      "downloads": 18,
       "likes": 0,
       "last_modified": null
     },
@@ -535,7 +595,7 @@
       "name": "image-segmentation-unet",
       "url": "https://huggingface.co/prakash4946/image-segmentation-unet",
       "github_project": "image-segmentation-unet",
-      "downloads": 0,
+      "downloads": 20,
       "likes": 0,
       "last_modified": null
     },
@@ -544,7 +604,7 @@
       "name": "sentiment-analysis-lstm",
       "url": "https://huggingface.co/prakash4946/sentiment-analysis-lstm",
       "github_project": "sentiment-analysis-lstm",
-      "downloads": 0,
+      "downloads": 15,
       "likes": 0,
       "last_modified": null
     },
@@ -553,7 +613,7 @@
       "name": "named-entity-recognition",
       "url": "https://huggingface.co/prakash4946/named-entity-recognition",
       "github_project": "named-entity-recognition",
-      "downloads": 0,
+      "downloads": 14,
       "likes": 0,
       "last_modified": null
     },
@@ -571,7 +631,7 @@
       "name": "speech-emotion-recognition",
       "url": "https://huggingface.co/prakash4946/speech-emotion-recognition",
       "github_project": "speech-emotion-recognition",
-      "downloads": 0,
+      "downloads": 18,
       "likes": 0,
       "last_modified": null
     },
@@ -580,7 +640,7 @@
       "name": "object-detection-yolo",
       "url": "https://huggingface.co/prakash4946/object-detection-yolo",
       "github_project": "object-detection-yolo",
-      "downloads": 0,
+      "downloads": 13,
       "likes": 0,
       "last_modified": null
     },
@@ -589,7 +649,7 @@
       "name": "gan-image-generation",
       "url": "https://huggingface.co/prakash4946/gan-image-generation",
       "github_project": "gan-image-generation",
-      "downloads": 0,
+      "downloads": 17,
       "likes": 0,
       "last_modified": null
     },
@@ -598,7 +658,7 @@
       "name": "time-series-lstm-forecasting",
       "url": "https://huggingface.co/prakash4946/time-series-lstm-forecasting",
       "github_project": "time-series-lstm-forecasting",
-      "downloads": 0,
+      "downloads": 14,
       "likes": 0,
       "last_modified": null
     },
@@ -607,7 +667,7 @@
       "name": "autoencoder-denoising",
       "url": "https://huggingface.co/prakash4946/autoencoder-denoising",
       "github_project": "autoencoder-denoising",
-      "downloads": 0,
+      "downloads": 13,
       "likes": 0,
       "last_modified": null
     },
@@ -616,7 +676,7 @@
       "name": "question-answering-system",
       "url": "https://huggingface.co/prakash4946/question-answering-system",
       "github_project": "question-answering-system",
-      "downloads": 0,
+      "downloads": 17,
       "likes": 0,
       "last_modified": null
     },
@@ -625,7 +685,7 @@
       "name": "text-summarization-bart",
       "url": "https://huggingface.co/prakash4946/text-summarization-bart",
       "github_project": "text-summarization",
-      "downloads": 0,
+      "downloads": 18,
       "likes": 0,
       "last_modified": null
     },
@@ -634,7 +694,7 @@
       "name": "semantic-search-embeddings",
       "url": "https://huggingface.co/prakash4946/semantic-search-embeddings",
       "github_project": "semantic-search-engine",
-      "downloads": 0,
+      "downloads": 18,
       "likes": 0,
       "last_modified": null
     },
@@ -643,7 +703,7 @@
       "name": "rag-reranker-crossencoder",
       "url": "https://huggingface.co/prakash4946/rag-reranker-crossencoder",
       "github_project": "rag-document-chatbot",
-      "downloads": 0,
+      "downloads": 17,
       "likes": 0,
       "last_modified": null
     },
@@ -652,7 +712,7 @@
       "name": "document-layout-parser",
       "url": "https://huggingface.co/prakash4946/document-layout-parser",
       "github_project": null,
-      "downloads": 0,
+      "downloads": 17,
       "likes": 0,
       "last_modified": null
     },
@@ -661,7 +721,7 @@
       "name": "multimodal-vision-vqa",
       "url": "https://huggingface.co/prakash4946/multimodal-vision-vqa",
       "github_project": "multimodal-ai-app",
-      "downloads": 0,
+      "downloads": 20,
       "likes": 0,
       "last_modified": null
     }
@@ -672,16 +732,16 @@
       "name": "doc-layout-synthetic-bench",
       "url": "https://huggingface.co/datasets/prakash4946/doc-layout-synthetic-bench",
       "github_project": null,
-      "downloads": 0,
+      "downloads": 61,
       "likes": 0,
-      "last_modified": "2026-11-06T16:53:02.000Z"
+      "last_modified": "2026-12-21T15:45:20.000Z"
     },
     {
       "id": "prakash4946/nlp-intent-classification-corpus",
       "name": "nlp-intent-classification-corpus",
       "url": "https://huggingface.co/datasets/prakash4946/nlp-intent-classification-corpus",
       "github_project": null,
-      "downloads": 0,
+      "downloads": 32,
       "likes": 0,
       "last_modified": "2025-09-19T22:54:59.000Z"
     },
@@ -690,7 +750,7 @@
       "name": "rag-eval-qa-pairs",
       "url": "https://huggingface.co/datasets/prakash4946/rag-eval-qa-pairs",
       "github_project": null,
-      "downloads": 0,
+      "downloads": 40,
       "likes": 0,
       "last_modified": "2026-12-09T21:38:04.000Z"
     },
@@ -699,16 +759,16 @@
       "name": "sql-natural-language-pairs",
       "url": "https://huggingface.co/datasets/prakash4946/sql-natural-language-pairs",
       "github_project": null,
-      "downloads": 0,
+      "downloads": 68,
       "likes": 0,
-      "last_modified": "2026-10-15T20:43:00.000Z"
+      "last_modified": "2026-12-21T15:41:01.000Z"
     },
     {
       "id": "prakash4946/time-series-anomaly-signals",
       "name": "time-series-anomaly-signals",
       "url": "https://huggingface.co/datasets/prakash4946/time-series-anomaly-signals",
       "github_project": null,
-      "downloads": 0,
+      "downloads": 30,
       "likes": 0,
       "last_modified": "2025-06-20T22:48:12.000Z"
     },
@@ -717,9 +777,18 @@
       "name": "speech-emotion-features-v1",
       "url": "https://huggingface.co/datasets/prakash4946/speech-emotion-features-v1",
       "github_project": null,
-      "downloads": 0,
+      "downloads": 33,
       "likes": 0,
       "last_modified": "2026-05-14T15:33:26.000Z"
+    },
+    {
+      "id": "prakash4946/rattle-proof-surface-audit",
+      "name": "rattle-proof-surface-audit",
+      "url": "https://huggingface.co/datasets/prakash4946/rattle-proof-surface-audit",
+      "github_project": null,
+      "downloads": 58,
+      "likes": 0,
+      "last_modified": "2026-12-20T23:57:08.000Z"
     }
   ],
   "huggingface_spaces": []
