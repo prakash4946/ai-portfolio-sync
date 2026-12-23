@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 USER = "prakash4946"
+MAX_RESPONSE_BYTES = 5 * 1024 * 1024  # 5 MiB cap per API response
 ROOT = Path(__file__).resolve().parent.parent
 
 # HF items whose name differs from the GitHub project they belong to.
@@ -22,9 +23,27 @@ ALIASES = {
 
 
 def fetch(url):
+    """Fetch a JSON list from a public API, with a hard size cap.
+
+    Raises ValueError with a clean message on oversized, non-JSON, or
+    wrongly-shaped responses instead of exhausting memory or crashing
+    later with a bare KeyError/TypeError.
+    """
     req = urllib.request.Request(url, headers={"User-Agent": "ai-portfolio-sync"})
     with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+        raw = r.read(MAX_RESPONSE_BYTES + 1)
+    if len(raw) > MAX_RESPONSE_BYTES:
+        raise ValueError(
+            f"response from {url} exceeds {MAX_RESPONSE_BYTES} byte cap")
+    try:
+        data = json.loads(raw)
+    except (json.JSONDecodeError, UnicodeDecodeError) as exc:
+        raise ValueError(f"response from {url} is not valid JSON") from exc
+    if not isinstance(data, list) or not all(
+            isinstance(item, dict) for item in data):
+        raise ValueError(
+            f"response from {url} must be a JSON list of objects")
+    return data
 
 
 def main():
